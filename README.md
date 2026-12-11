@@ -1,4 +1,4 @@
-## API Channel Public API demo
+Dzinersilent ## API Channel Public API demo
 
 This repo is a POC implementation using Public API of Chatwoot's API Channels.
 
